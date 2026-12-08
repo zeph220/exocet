@@ -12,7 +12,7 @@ html.protege img {
 
 :root {
 	--foret: #0d2b1c;
-	--vert: #1d8a4c;
+	--vert: #1b4521;
 	--ecume: #f5faf6;
 	--or: #e8b04b;
 	--blanc: #ffffff;
@@ -104,7 +104,7 @@ h1, h2, h3 {
 	gap: 1.25rem;
 	padding: 6rem 1.5rem 3rem;
 	background-color: var(--foret);
-	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(29, 138, 76, 0.85) 100%), url("../assets/fanion.png");
+	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(27, 69, 33, 0.85) 100%), url("../assets/fanion.png");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -183,7 +183,7 @@ h1, h2, h3 {
 .box-3d {
 	background-image: linear-gradient(160deg, var(--foret) 0%, var(--vert) 100%);
 	border-radius: 18px;
-	box-shadow: 0 16px 40px rgba(13, 43, 28, 0.35), inset 0 0 60px rgba(29, 138, 76, 0.25);
+	box-shadow: 0 16px 40px rgba(13, 43, 28, 0.35), inset 0 0 60px rgba(27, 69, 33, 0.25);
 	padding: 1rem 1rem 0.5rem;
 }
 
@@ -250,7 +250,7 @@ h1, h2, h3 {
 }
 
 .bandeau-camps {
-	background-image: linear-gradient(rgba(13, 43, 28, 0.45), rgba(29, 138, 76, 0.35)), url("../assets/france-camps.png"), url("../assets/france-camps-flou.jpg");
+	background-image: linear-gradient(rgba(13, 43, 28, 0.45), rgba(27, 69, 33, 0.35)), url("../assets/france-camps.png"), url("../assets/france-camps-flou.jpg");
 	background-size: cover, contain, cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -316,7 +316,7 @@ h1, h2, h3 {
 	min-height: 55vh;
 	padding: 6rem 1.5rem 3rem;
 	background-color: var(--foret);
-	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(29, 138, 76, 0.85) 100%), url("../assets/fanion.png");
+	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(27, 69, 33, 0.85) 100%), url("../assets/fanion.png");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -435,7 +435,7 @@ h1, h2, h3 {
 	font-family: inherit;
 	font-size: 1rem;
 	color: var(--texte);
-	background-color: rgba(29, 138, 76, 0.08);
+	background-color: rgba(27, 69, 33, 0.08);
 	border: none;
 	border-radius: 10px;
 	padding: 0.75rem 1rem;
@@ -444,12 +444,12 @@ h1, h2, h3 {
 }
 
 .tl-btn:hover {
-	background-color: rgba(29, 138, 76, 0.16);
+	background-color: rgba(27, 69, 33, 0.16);
 	transform: translateX(4px);
 }
 
 .tl-btn.ouvert {
-	background-color: rgba(29, 138, 76, 0.22);
+	background-color: rgba(27, 69, 33, 0.22);
 }
 
 .tl-pastille {
@@ -458,7 +458,7 @@ h1, h2, h3 {
 	height: 14px;
 	border-radius: 50%;
 	background-color: var(--vert);
-	box-shadow: 0 0 0 3px rgba(29, 138, 76, 0.2);
+	box-shadow: 0 0 0 3px rgba(27, 69, 33, 0.2);
 	transition: transform 0.2s ease;
 }
 
@@ -576,7 +576,7 @@ html {
 }
 
 .page-hero-camps {
-	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(29, 138, 76, 0.85) 100%), url("../assets/france-camps-flou.jpg");
+	background-image: linear-gradient(160deg, rgba(13, 43, 28, 0.92) 0%, rgba(27, 69, 33, 0.85) 100%), url("../assets/france-camps-flou.jpg");
 }
 
 .camps {
