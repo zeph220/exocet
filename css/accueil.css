@@ -63,10 +63,11 @@ h1, h2, h3 {
 	align-items: center;
 }
 
-.logo img {
-	height: 48px;
-	width: auto;
-	display: block;
+.logo-texte {
+	font-family: "Baloo 2", sans-serif;
+	font-weight: 800;
+	font-size: 1.5rem;
+	color: #ffffff;
 }
 
 .nav {
@@ -145,21 +146,13 @@ h1, h2, h3 {
 	margin: 0 auto;
 	padding: 2rem 1.5rem;
 	display: grid;
-	grid-template-columns: 1.2fr 1fr;
+	grid-template-columns: 1fr;
 	align-items: center;
 	gap: 2rem;
 }
 
 .blason p {
 	font-size: 1.05rem;
-}
-
-.fanion-box img {
-	width: 100%;
-	height: auto;
-	background-color: var(--ecume);
-	border-radius: 12px;
-	box-shadow: 0 12px 30px rgba(13, 43, 28, 0.25);
 }
 
 .presentation {
