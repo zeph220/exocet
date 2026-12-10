@@ -38,7 +38,7 @@ h1, h2, h3 {
 
 .souligne {
 	text-decoration: underline;
-	text-decoration-color: var(--vert);
+	text-decoration-color: var(--or);
 	text-decoration-thickness: 3px;
 	text-underline-offset: 6px;
 }
@@ -63,11 +63,10 @@ h1, h2, h3 {
 	align-items: center;
 }
 
-.logo-texte {
-	font-family: "Baloo 2", sans-serif;
-	font-weight: 800;
-	font-size: 1.5rem;
-	color: #ffffff;
+.logo img {
+	height: 48px;
+	width: auto;
+	display: block;
 }
 
 .nav {
@@ -117,7 +116,7 @@ h1, h2, h3 {
 	font-weight: 800;
 	color: #ffffff;
 	text-decoration: underline;
-	text-decoration-color: var(--blanc);
+	text-decoration-color: var(--or);
 	text-decoration-thickness: 4px;
 	text-underline-offset: 12px;
 }
@@ -153,6 +152,21 @@ h1, h2, h3 {
 
 .blason p {
 	font-size: 1.05rem;
+}
+
+.fanion-box img {
+	width: 100%;
+	height: auto;
+	background-color: var(--ecume);
+	border-radius: 12px;
+	box-shadow: 0 12px 30px rgba(13, 43, 28, 0.25);
+}
+
+.fanion-legende {
+	text-align: center;
+	font-style: italic;
+	font-size: 0.95rem;
+	color: rgba(31, 41, 51, 0.7);
 }
 
 .presentation {
